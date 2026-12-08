@@ -1,0 +1,51 @@
+name: "🐛 BUG 反馈"
+description: "在游玩《停火之前》时遇到了异常情况、卡死、显示错误或交互失效？请在这里告诉我们！"
+title: "[BUG] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮忙反馈问题！无需填写任何插件版本或技术日志，只需按你在游戏里看到的实际情况简单描述即可。
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "游玩模式"
+      description: "遇到问题时你正在玩哪种对局？"
+      options:
+        - "单人求生（独狼/单户）"
+        - "双人 / 小队同住合作"
+        - "多户围城同局（含其他玩家家庭）"
+        - "序章教学 / 车站大厅"
+        - "不确定"
+    validations:
+      required: true
+  - type: input
+    id: timing
+    attributes:
+      label: "大概发生在第几天 / 什么时段？"
+      placeholder: "例如：第 3 天夜晚在避难所做饭时 / 撤离卡车到来时"
+    validations:
+      required: false
+  - type: textarea
+    id: happened
+    attributes:
+      label: "当时发生了什么？（复现经过）"
+      description: "请描述你当时做了什么操作、看到了什么异常现象。"
+      placeholder: "例如：我在炉灶里放了生肉和燃料，看到火焰亮了，但进度箭头一直卡在最左边不动……"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "你原本预期应该发生什么？"
+      placeholder: "例如：进度条正常走完并做出熟食。"
+    validations:
+      required: false
+  - type: textarea
+    id: media
+    attributes:
+      label: "游戏截图或录屏（强烈推荐）"
+      description: "直接把截图粘贴或拖拽到这里即可！"
+    validations:
+      required: false
