@@ -1,0 +1,42 @@
+name: "💡 玩法与体验建议"
+description: "对操作手感、界面提示、生存机制或新内容有想法？欢迎告诉我们！"
+title: "[建议] "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出你的想法！我们会结合《停火之前》的围城生存基调逐条评估并回复你。
+  - type: dropdown
+    id: area
+    attributes:
+      label: "建议所属方向"
+      options:
+        - "操作手感与防误触（交互 / 快捷键 / 界面提示）"
+        - "避难所经营（建造 / 烹饪 / 种植 / 制作）"
+        - "夜间搜刮与战斗潜行"
+        - "交易、访客与撤离事件"
+        - "视听演出与氛围细节"
+        - "其他玩法建议"
+    validations:
+      required: true
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: "目前让你觉得不便或可以更好的场景是什么？"
+      placeholder: "例如：空手收完第一块菜圃后手里自动拿上了蔬菜，再去右键第二块种着草药的菜圃时，不小心把草药改种成蔬菜了……"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "你希望改成什么样的效果或玩法？"
+      placeholder: "例如：希望普通右键永远优先收菜，改成潜行+右键才触发改种。"
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: "补充截图或参考说明（可选）"
+    validations:
+      required: false
